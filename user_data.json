@@ -1,0 +1,16 @@
+{
+  "userOneID": {
+    "firstname": "John",
+    "lastname": "Doe",
+    "email": "johndoe@gmail.com",
+    "phone": "0435245777",
+    "role": "standard"
+  },
+  "userTwoID": {
+    "firstname": "Mary",
+    "lastname": "Jane",
+    "email": "maryjane@gmail.com",
+    "phone": "0435245777",
+    "role": "admin"
+  }
+}
